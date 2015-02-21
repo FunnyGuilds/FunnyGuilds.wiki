@@ -1,1 +1,1 @@
-Welcome to the FunnyGuilds wiki!
+Spis treści:
