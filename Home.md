@@ -1,1 +1,1 @@
- .
+* [PL - FAQ](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-FAQ)
