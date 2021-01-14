@@ -24,5 +24,5 @@ Spis treści:
 
 <hr>
 
-**Q: Jak ustawić hologramy z najlepszymi gildiami?**
+**Q: Jak ustawić hologramy z najlepszymi gildiami?**<br>
 **A:** [Przykładowa konfiguracja hologramów przy użyciu PlaceholderAPI, HolographicExtension oraz HolographicDisplays](https://github.com/FunnyGuilds/FunnyGuilds/issues/1400#issuecomment-759867633)
