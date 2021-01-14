@@ -4,6 +4,7 @@ Spis treści:
 * Co to jest wersja nightly i gdzie ją mogę pobrać?
 * Gdzie znajdę listę uprawnień do FunnyGuilds?
 * Nie działają mi tagi, scoreboardy i punkty pod nickiem
+* Hologramy z najlepszymi gildiami
 
 <hr>
 
@@ -20,3 +21,8 @@ Spis treści:
 
 **Q: Nie działają mi tagi, scoreboardy i punkty pod nickiem**<br>
 **A:** Najczęstszym powodem tego typu błędów jest inny plugin używający scoreboardów i elementów związanych z nimi jak np. tagi teamów nad głową czy punkty pod nickiem. Z uwagi na brak sensownego API ze strony Bukkita, każdy plugin próbuje rejestrować swoje scoreboardy, co jest powodem wielu konfliktów. Przykładem może być Scoreboard Stats, który do poprawnego działania wspiera opcję `compatibility mode`. Jeżeli plugin nie posiada podobnej opcji w configu, to jest niekompatybilny z FunnyGuilds.
+
+<hr>
+
+**Q: Jak ustawić hologramy z najlepszymi gildiami?**
+**A:** [Przykładowa konfiguracja hologramów przy użyciu PlaceholderAPI, HolographicExtension oraz HolographicDisplays](https://github.com/FunnyGuilds/FunnyGuilds/issues/1400#issuecomment-759867633)
