@@ -32,4 +32,4 @@ Spis treści:
 
 **Q: Jak zintegrować plugin z CombatLogX**<br>
 **A:** Przede wszystkim pamiętaj, aby nie testować tego z uprawnieniami administratora/`op`, gdyż CombatLogX nie zabija takich użytkowników. 
-Zwróć również uwagę na ustawienia wyświetlanych wiadomości, gdyż CombatLogX może nadpisywać wiadomość ustawioną w FunnyGuilds.
+Zwróć również uwagę na ustawienia wyświetlanych wiadomości po śmierci, gdyż CombatLogX może nadpisywać wiadomość ustawioną w FunnyGuilds.
