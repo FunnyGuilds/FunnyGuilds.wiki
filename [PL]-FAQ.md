@@ -5,6 +5,7 @@ Spis treści:
 * Gdzie znajdę listę uprawnień do FunnyGuilds?
 * Nie działają mi tagi, scoreboardy i punkty pod nickiem
 * Hologramy z najlepszymi gildiami
+* Integracja z CombatLogX
 
 <hr>
 
@@ -26,3 +27,9 @@ Spis treści:
 
 **Q: Jak ustawić hologramy z najlepszymi gildiami?**<br>
 **A:** [Przykładowa konfiguracja hologramów przy użyciu PlaceholderAPI, HolographicExtension oraz HolographicDisplays](https://github.com/FunnyGuilds/FunnyGuilds/issues/1400#issuecomment-759867633)
+
+<hr>
+
+**Q: Jak zintegrować plugin z CombatLogX**<br>
+**A:** Przede wszystkim pamiętaj, aby nie testować tego z uprawnieniami administratora/`op`, gdyż CombatLogX nie zabija takich użytkowników. 
+Zwróć również uwagę na ustawienia wyświetlanych wiadomości, gdyż CombatLogX może nadpisywać wiadomość ustawioną w FunnyGuilds.
