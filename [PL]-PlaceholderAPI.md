@@ -1,0 +1,35 @@
+### PlaceholderAPI
+Możesz użyć zmiennych z FunnyGuilds w innych pluginach, które obsługują [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+### Zmienne gracza
+> `%funnyguilds_player%`  
+> `%funnyguilds_ping%`  
+> `%funnyguilds_ping-format%`  
+> `%funnyguilds_points%`  
+> `%funnyguilds_points-format%`  
+> `%funnyguilds_kills%`  
+> `%funnyguilds_deaths%`  
+> `%funnyguilds_kdr%`  
+> `%funnyguilds_position%`  
+### Zmienne gildii
+> `%funnyguilds_g-allies%`  
+> `%funnyguilds_g-deaths%`  
+> `%funnyguilds_g-deputies%`  
+> `%funnyguilds_g-deputy%`  
+> `%funnyguilds_g-kdr%`  
+> `%funnyguilds_g-kills%`  
+> `%funnyguilds_g-lives%`  
+> `%funnyguilds_g-members-all%`  
+> `%funnyguilds_g-members-online%`  
+> `%funnyguilds_g-name%`  
+> `%funnyguilds_g-owner%`  
+> `%funnyguilds_g-points-format%`  
+> `%funnyguilds_g-points%`  
+> `%funnyguilds_g-position%`  
+> `%funnyguilds_g-region-size%`  
+> `%funnyguilds_g-tag%`  
+> `%funnyguilds_g-validity%`  
+### Zmienne globalne
+> `%funnyguilds_gtop-x%`  
+> `%funnyguilds_ptop-x%`  
+> `%funnyguilds_guilds%`  
+> `%funnyguilds_users%`  
