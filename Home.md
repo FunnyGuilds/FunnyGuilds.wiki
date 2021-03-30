@@ -12,6 +12,7 @@
 
 #### English [EN]
 * [EN - PlaceholderAPI](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BEN%5D-PlaceholderAPI)
+* [EN - Permissions](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BEN%5D-Permissions)
 
 #### Polski [PL]
 * [PL - FAQ](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-FAQ)
