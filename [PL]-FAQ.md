@@ -16,7 +16,7 @@ Spis treści:
 <hr>
 
 **Q: Gdzie znajdę listę uprawnień do FunnyGuilds?**<br>
-**A:** Listę uprawnień można znaleźć tutaj: [plugin.yml](https://github.com/FunnyGuilds/FunnyGuilds/blob/master/src/main/resources/plugin.yml)
+**A:** Listę uprawnień można znaleźć [tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Permisje).
 
 <hr>
 
