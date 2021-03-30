@@ -1,8 +1,8 @@
 ### 
 > Notka: Tylko gracze z odpowiednimi permisjami mogą używać komend z sekcji _**`Komendy dla Administratora`**_.   
 > Notka: Listę permisji możesz znaleźć [tutaj](#).
-***
-## Komendy dla Administratora
+
+### Komendy dla Administratora
 > ### - Ogólne -
 > `/funnyguilds`  
 > Sprawdza wersję FunnyGuilds.  
@@ -88,7 +88,7 @@
 
 ***
 
-## Komendy dla Gracza
+### Komendy dla Gracza
 
 > ### - Informacyjne -  
 > 
