@@ -43,3 +43,5 @@
     funnyguilds.setbase
     funnyguilds.top
     funnyguilds.validity
+#### Inne uprawnienia `-`  
+    funnyguilds.ranking.exempt
