@@ -1,5 +1,5 @@
 ### PlaceholderAPI
-Możesz użyć zmiennych z FunnyGuilds w innych pluginach, które obsługują [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+FunnyGuilds daje możliwość użycia placeholder'ów w innych pluginach, które obsługują wtyczkę [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 ### Zmienne gracza
 > `%funnyguilds_player%`  
 > `%funnyguilds_ping%`  
