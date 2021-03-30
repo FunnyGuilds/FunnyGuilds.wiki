@@ -1,3 +1,4 @@
+> Note: If you want to use placeholders in your own plugin using PlaceholderAPI, then check out this guide [Adding placeholders to PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Hook-into-PlaceholderAPI#adding-placeholders-to-placeholderapi).
 ### PlaceholderAPI
 You can use of placeholders from FunnyGuilds in other plugins that support the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 ### Player
