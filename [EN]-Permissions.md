@@ -1,5 +1,5 @@
 > Note: To manage permissions, you need a permissions plugin. An example of a good permissions plugin is [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/).  
-> Note: Detailed information on permissions can be found in [plugin.yml](https://github.com/FunnyGuilds/FunnyGuilds/blob/master/src/main/resources/plugin.yml).
+> Note: The original FunnyGuilds permissions list can be found in [plugin.yml](https://github.com/FunnyGuilds/FunnyGuilds/blob/master/src/main/resources/plugin.yml) (For experienced users)   
 ## FunnyGuilds permissions
 
 #### `funnyguilds.*` - All FunnyGuilds permissions `OP`  
