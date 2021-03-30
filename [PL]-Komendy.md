@@ -1,6 +1,6 @@
 ### 
 > Notka: Tylko gracze z odpowiednimi permisjami mogą używać komend z sekcji _**`Komendy dla Administratora`**_.   
-> Notka: Listę permisji możesz znaleźć [tutaj](#).
+> Notka: Listę permisji możesz znaleźć [tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Permisje).
 
 ### Komendy dla Administratora
 > ### - Ogólne -
