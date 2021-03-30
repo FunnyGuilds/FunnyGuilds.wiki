@@ -1,5 +1,5 @@
 ### 
-> Notka: Tylko gracze z odpowiednimi permisjami mogą używać komend z sekcji _**`Komendy dla Administratora`**_.
+> Notka: Tylko gracze z odpowiednimi permisjami mogą używać komend z sekcji _**`Komendy dla Administratora`**_.   
 > Notka: Listę permisji możesz znaleźć [tutaj](#).
 ***
 ## Komendy dla Administratora
