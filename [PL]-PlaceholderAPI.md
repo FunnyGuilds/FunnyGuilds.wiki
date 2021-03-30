@@ -1,3 +1,4 @@
+> Notka: Jeśli chcesz użyć placeholder'ów we własnym pluginie wykorzystując PlaceholderAPI, zapoznaj się z tym poradnikiem [Adding placeholders to PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Hook-into-PlaceholderAPI#adding-placeholders-to-placeholderapi).
 ### PlaceholderAPI
 FunnyGuilds daje możliwość użycia placeholder'ów w innych pluginach, które obsługują wtyczkę [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 ### Zmienne gracza
