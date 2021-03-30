@@ -1,5 +1,5 @@
 > Notka: Aby zarządzać permisjami, potrzebna jest do tego wtyczka uprawnień. Przykładową taką wtyczką będzie [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/).  
-> Notka: (Dla doświadczonych) Oryginalny zapis permisji FunnyGuilds znajduje się w [plugin.yml](https://github.com/FunnyGuilds/FunnyGuilds/blob/master/src/main/resources/plugin.yml).
+> Notka: Oryginalny zapis permisji FunnyGuilds znajduje się w [plugin.yml](https://github.com/FunnyGuilds/FunnyGuilds/blob/master/src/main/resources/plugin.yml) (Dla doświadczonych)   
 ## Spis wszystkich permisji FunnyGuilds
 
 #### `funnyguilds.*` - Wszystkie uprawnienia FunnyGuilds `OP`  
