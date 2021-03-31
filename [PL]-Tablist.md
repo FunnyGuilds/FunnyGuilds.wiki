@@ -7,6 +7,9 @@ Tutaj zostały opisane dokładnie wszystkie ustawienia dotyczące Tablisty.
 - Aby szybko się poruszać po konfiguracji i znaleźć odpowiednie linijki polecam użyć skrótu `CTRL + F`, dzięki któremu będziemy mogli szybko wyszukać dany fragment konfiguracji.
 - Po przesłaniu nowej konfiguracji nie reloaduj serwera po przez `/reload`! **Użyj komendy `/funnyguilds reload` lub zrestartuj serwer `/restart`.**
 ***
+### UWAGA! Przedstawiona konfiguracja posiada nową składnię! Zostanie ona wprowadzona dopiero w nowej aktualizacji FunnyGuilds!
+(Poradnik wiki posiada drobne różnice w konfiguracji skupiające się na cudzysłowach, apostrofach, przecinkach itd.)
+***
 ### Podstawowe ustawienia
 W sekcji `player-list:` możemy ustawić wygląd wierszy tablisty.  
 Można je numerować **od 1 do 80** maksymalnie. [Tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) pokazano w jaki sposób są numerowane wiersze tablisty.
