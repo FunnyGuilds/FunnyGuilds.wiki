@@ -16,6 +16,7 @@
 
 #### Polski [PL]
 * [PL - FAQ](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-FAQ)
+* [PL - Tablist](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist)
 * [PL - Komendy](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Komendy)
 * [PL - Permisje](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Permisje)
 * [PL - PlaceholderAPI](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-PlaceholderAPI)
