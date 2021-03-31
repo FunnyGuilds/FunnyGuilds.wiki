@@ -9,7 +9,7 @@ Tutaj zostały opisane dokładnie wszystkie ustawienia dotyczące Tablisty.
 ***
 ### Podstawowe ustawienia
 W sekcji `player-list:` możemy ustawić wygląd wierszy tablisty.  
-Można je numerować **od 1 do 80** maksymalnie. [Tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/_new#schemat-numeracji-tablisty) pokazano w jaki sposób są numerowane wiersze tablisty.
+Można je numerować **od 1 do 80** maksymalnie. [Tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) pokazano w jaki sposób są numerowane wiersze tablisty.
 > ```yml
 > player-list:
 >   '1': '&7Nick: &b{PLAYER}'
@@ -37,7 +37,7 @@ Można je numerować **od 1 do 80** maksymalnie. [Tutaj](https://github.com/Funn
 > Notka: ustawienie znajduje się w pliku **config.yml**
 ***
 ### Nagłówek i stopka
-Nagłówek i stopka tablisty zostały zaprezentowane [tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/_new#schemat-numeracji-tablisty) (nagłówek `player-list-header`) (stopka `player-list-footer`), możesz zmienić ich wygląd w pliku `config.yml`.
+Nagłówek i stopka tablisty zostały zaprezentowane [tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) (nagłówek `player-list-header`) (stopka `player-list-footer`), możesz zmienić ich wygląd w pliku `config.yml`.
 > ```yml
 > # Wyglad naglowka w liscie graczy.
 > player-list-header: '&7FunnyGuilds &b4.9.3 Tribute'
@@ -112,7 +112,7 @@ Wszystkie informacje o Braku gildii, topki, sojuszników, zastępców itd. może
 ***
 
 ### Podstawowe zmienne
-Mogą zostać użyte w [skekcji `player-list`](https://github.com/FunnyGuilds/FunnyGuilds/wiki/_new#podstawowe-ustawienia) oraz w [nagłówku i stopce](https://github.com/FunnyGuilds/FunnyGuilds/wiki/_new#nagłówek-i-stopka)
+Mogą zostać użyte w [skekcji `player-list`](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#podstawowe-ustawienia) oraz w [nagłówku i stopce](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#nagłówek-i-stopka)
 > ### Spis zmiennych gracza:  
 > `{PLAYER}` - nazwa gracza  
 > `{WORLD}` - swiat, w ktorym znajduje sie gracz  
