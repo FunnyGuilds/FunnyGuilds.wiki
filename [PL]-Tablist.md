@@ -172,12 +172,22 @@ Mogą zostać użyte w [skekcji `player-list`](https://github.com/FunnyGuilds/Fu
 FunnyGuilds wspiera dodatkowe znaczniki od [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). 
 Po zainstalowaniu wtyczki PlaceholderAPI możesz pobrać nowe znaczniki.  
 > Przykładowo, aby posiadać znaczniki dotyczące gracza wystarczy wpisać:  
-> **/papi ecloud download Player**  
-> **/papi reload**  
+> _**/papi ecloud download Player**_  
+> _**/papi reload**_ 
+>  
 > Po wykonaniu tej komendy wszystkie znaczniki takie jak ilość HP `%player_health%` będą już obsługiwane w TabList FunnyGuilds.  
 
 Pełną listę możliwych znaczników i komend do nich znajdziesz [tutaj](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#papi-placeholders-1).
 
+***
+
+### MVdWPlaceholderAPI 
+FunnyGuilds wspiera dodatkowe znaczniki od [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/). 
+Po zainstalowaniu wtyczki możesz używać znaczników od MVdWPlaceholderAPI w tablist.
+***
+
+### BungeeTabListPlus
+FunnyGuilds wspiera takze placeholdery w BungeeTabListPlus. Więcej informacji na ten temat pojawi się [tutaj](#).
 ***
 
 ### Schemat numeracji TabListy.  
