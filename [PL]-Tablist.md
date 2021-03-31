@@ -13,7 +13,7 @@ Tutaj zostały opisane dokładnie wszystkie ustawienia dotyczące Tablisty.
 
 ### Podstawowe ustawienia
 W sekcji `player-list:` możemy ustawić wygląd wierszy tablisty.  
-Można je numerować **od 1 do 80** maksymalnie. [Tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) pokazano w jaki sposób są numerowane wiersze tablisty.
+Można je numerować **od 1 do 80** maksymalnie. W [Schemacie numeracji Tablisty](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) pokazano w jaki sposób są numerowane wiersze tablisty.
 > ```yml
 > player-list:
 >   '1': '&7Nick: &b{PLAYER}'
@@ -41,7 +41,7 @@ Można je numerować **od 1 do 80** maksymalnie. [Tutaj](https://github.com/Funn
 > Notka: ustawienie znajduje się w pliku **config.yml**
 ***
 ### Nagłówek i stopka
-Nagłówek i stopka tablisty zostały zaprezentowane [tutaj](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) (nagłówek `player-list-header`) (stopka `player-list-footer`), możesz zmienić ich wygląd w pliku `config.yml`.
+Nagłówek i stopka tablisty zostały zaprezentowane w [Schemacie numeracji Tablisty](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) (nagłówek `player-list-header`) (stopka `player-list-footer`), możesz zmienić ich wygląd w pliku `config.yml`.
 > ```yml
 > # Wyglad naglowka w liscie graczy.
 > player-list-header: '&7FunnyGuilds &b4.9.3 Tribute'
@@ -128,7 +128,7 @@ Po zainstalowaniu wtyczki PlaceholderAPI możesz pobrać nowe znaczniki.
 >  
 > Po wykonaniu tej komendy wszystkie znaczniki takie jak ilość HP `%player_health%` będą już obsługiwane w TabList FunnyGuilds.  
 
-Pełną listę możliwych znaczników i komend do nich znajdziesz [tutaj](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#papi-placeholders-1).
+Pełna lista możliwych znaczników i komend do nich [PAPI-placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#papi-placeholders-1).
 
 ***
 
@@ -138,7 +138,7 @@ Po zainstalowaniu wtyczki możesz używać znaczników od MVdWPlaceholderAPI w t
 ***
 
 ### BungeeTabListPlus
-FunnyGuilds wspiera takze placeholdery w BungeeTabListPlus. Więcej informacji na ten temat pojawi się [tutaj](#).
+FunnyGuilds wspiera takze placeholdery w BungeeTabListPlus. Więcej informacji na ten temat pojawi się [[PL] - BungeeTabListPlus](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#BungeeTabListPlus).
 ***
 
 ### Schemat numeracji TabListy.  
