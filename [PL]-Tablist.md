@@ -116,7 +116,7 @@ Wszystkie informacje o Braku gildii, topki, sojuszników, zastępców itd. może
 ***
 
 ### Podstawowe zmienne
-Podstawowe zmienne zostały opisane w [[PL] Tablist - Zmienne](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist%5-%5Zmienne).
+Podstawowe zmienne zostały opisane w [[PL] Tablist - Zmienne](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist---Zmienne).
 ***
 
 ### PlaceholderAPI
