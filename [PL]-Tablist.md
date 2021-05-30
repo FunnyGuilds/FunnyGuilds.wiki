@@ -49,6 +49,14 @@ Nagłówek i stopka tablisty zostały zaprezentowane w [Schemacie numeracji Tabl
 > player-list-footer: '&c&lWiadomosci braku (pokazujace sie, gdy gracz nie ma gildii) mozna zmienic w pliku messages.yml!'
 > ```
 > Notka: ustawienie znajduje się w pliku **config.yml**
+
+Aby dodać kilka linijek do nagłówka lub stopki należy użyć znaku `|`, następnie wprowadzić kolejne linijki poprzedzając je dwiema spacjami
+> ```yml
+> # Wyglad stopki w liscie graczy.
+> player-list-footer: |
+>   linijka 1
+>   linijka 2
+> ```
 ***
 
 ### Informacja o "braku"
