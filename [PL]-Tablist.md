@@ -1,5 +1,5 @@
-### UWAGA! Przedstawiona konfiguracja posiada nową składnię! Zostanie ona wprowadzona dopiero w nowej aktualizacji FunnyGuilds!
-(Poradnik wiki posiada drobne różnice w konfiguracji skupiające się na cudzysłowach, apostrofach, przecinkach itd.)
+###
+#### UWAGA! Przedstawiona konfiguracja posiada składnię z nowego wydania FunnyGuilds v4.9.6+! Upewnij się, że masz aktualną wersję pluginu! 
 ***
 ### Lista graczy na serwerze
 Lista graczy inaczej "TabList" służy do pokazywania informacji o gildii, graczu, serwerze, topce itd.
@@ -16,27 +16,27 @@ W sekcji `player-list:` możemy ustawić wygląd wierszy tablisty.
 Można je numerować **od 1 do 80** maksymalnie. W [Schemacie numeracji Tablisty](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) pokazano w jaki sposób są numerowane wiersze tablisty.
 > ```yml
 > player-list:
->   '1': '&7Nick: &b{PLAYER}'
->   '2': '&7Ping: &b{PING}'
->   '3': '&7Punkty: &b{POINTS}'
->   '4': '&7Zabojstwa: &b{KILLS}'
->   '5': '&7Smierci: &b{DEATHS}'
->   '6': '&7KDR: &b{KDR}'
->   '7': '&7Gildia: &b{G-NAME}'
->   '9': '&7TAG: &b{G-TAG}'
->   '10': '&7Punkty gildii: &b{G-POINTS-FORMAT}'
->   '11': '&7Pozycja gildii: &b{G-POSITION}'
->   '12': '&7Liczba graczy online: &b{G-MEMBERS-ONLINE}'
->   '21': '&7Online: &b{ONLINE}'
->   '22': '&7TPS: &b{TPS}'
->   '41': '&bTop 3 Gildii'
->   '42': '&71. &b{GTOP-1}'
->   '43': '&72. &b{GTOP-2}'
->   '44': '&73. &b{GTOP-3}'
->   '61': '&bTop 3 Graczy'
->   '62': '&71. &b{PTOP-1}'
->   '63': '&72. &b{PTOP-2}'
->   '64': '&73. &b{PTOP-3}'
+>   1: '&7Nick: &b{PLAYER}'
+>   2: '&7Ping: &b{PING}'
+>   3: '&7Punkty: &b{POINTS}'
+>   4: '&7Zabojstwa: &b{KILLS}'
+>   5: '&7Smierci: &b{DEATHS}'
+>   6: '&7KDR: &b{KDR}'
+>   7: '&7Gildia: &b{G-NAME}'
+>   9: '&7TAG: &b{G-TAG}'
+>   10: '&7Punkty gildii: &b{G-POINTS-FORMAT}'
+>   11: '&7Pozycja gildii: &b{G-POSITION}'
+>   12: '&7Liczba graczy online: &b{G-MEMBERS-ONLINE}'
+>   21: '&7Online: &b{ONLINE}'
+>   22: '&7TPS: &b{TPS}'
+>   41: '&bTop 3 Gildii'
+>   42: '&71. &b{GTOP-1}'
+>   43: '&72. &b{GTOP-2}'
+>   44: '&73. &b{GTOP-3}'
+>   61: '&bTop 3 Graczy'
+>   62: '&71. &b{PTOP-1}'
+>   63: '&72. &b{PTOP-2}'
+>   64: '&73. &b{PTOP-3}'
 > ```
 > Notka: ustawienie znajduje się w pliku **config.yml**
 ***
@@ -87,7 +87,7 @@ Wszystkie informacje o Braku gildii, topki, sojuszników, zastępców itd. może
 
 > ```yml
 > # Liczba pingu pokazana przy kazdej komorce.
-> player-list-ping: '0'
+> player-list-ping: 0
 > ```
 > Notka: ustawienie znajduje się w pliku **config.yml**
 ***
@@ -96,7 +96,7 @@ Wszystkie informacje o Braku gildii, topki, sojuszników, zastępców itd. może
 `player-list-fill-cells:` Jeśli ustawione na `true` wszystkie komurki graczy zostaną zapełnione, nie zważywszy na liczbę graczy online.
 > ```yml
 > # Czy wszystkie mozliwe komorki maja zostac zapelnione, nie zwazywszy na liczbe graczy online
-> player-list-fill-cells: 'true'
+> player-list-fill-cells: true
 > ```
 > Notka: ustawienie znajduje się w pliku **config.yml**
 ***
@@ -107,9 +107,9 @@ Wszystkie informacje o Braku gildii, topki, sojuszników, zastępców itd. może
 ##### UWAGA: Czas jest podawany w tickach! (20 tick to 1 sekunda)
 > ```yml
 > # Czy tablista ma byc wlaczona
-> player-list-enable: 'true'
+> player-list-enable: true
 > # Co ile tickow lista graczy powinna zostac odswiezona
-> player-list-update-interval: '20'
+> player-list-update-interval: 20
 > ```
 > Notka: ustawienie znajduje się w pliku **config.yml**
 ***
@@ -118,7 +118,7 @@ Wszystkie informacje o Braku gildii, topki, sojuszników, zastępców itd. może
 `player-list-use-relationship-colors:` Jeśli ustawione na `true` kolory znaczników `{PTOP-%}` oraz `{GTOP-%}` będą pokolorowane w zależności od relacji gildyjnych [neutralność, sojusz, wojna]. Jeśli nie chcesz, aby kolory tych znaczników były zależne od relacji to ustaw na `false`.
 > ```yml
 > # Czy zmienne typu {PTOP-%} oraz {GTOP-%} powinny byc pokolorowane w zaleznosci od relacji gildyjnych
-> player-list-use-relationship-colors: 'false'
+> player-list-use-relationship-colors: false
 > ```
 > Notka: ustawienie znajduje się w pliku **config.yml**
 ***
