@@ -1,4 +1,3 @@
-###
 #### UWAGA! Przedstawiona konfiguracja posiada składnię z nowego wydania FunnyGuilds v4.9.6+! Upewnij się, że masz aktualną wersję pluginu! 
 ***
 ### Lista graczy na serwerze
