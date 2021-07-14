@@ -9,6 +9,8 @@ FunnyGuilds daje możliwość użycia placeholder'ów w innych pluginach, które
 > `%funnyguilds_points-format%`  
 > `%funnyguilds_kills%`  
 > `%funnyguilds_deaths%`  
+> `%funnyguilds_assists%`  
+> `%funnyguilds_logouts%`  
 > `%funnyguilds_kdr%`  
 > `%funnyguilds_position%`  
 ### Zmienne gildii
