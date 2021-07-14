@@ -9,6 +9,8 @@ You can use of placeholders from FunnyGuilds in other plugins that support the [
 > `%funnyguilds_points-format%`  
 > `%funnyguilds_kills%`  
 > `%funnyguilds_deaths%`  
+> `%funnyguilds_assists%`  
+> `%funnyguilds_logouts%`  
 > `%funnyguilds_kdr%`  
 > `%funnyguilds_position%`  
 ### Guild
