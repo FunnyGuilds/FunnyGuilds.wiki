@@ -17,10 +17,11 @@ maven { url "https://repo.panda-lang.org/releases" }
   <groupId>net.dzikoysk.funnyguilds</groupId>
   <artifactId>plugin</artifactId>
   <version>4.10.0</version>
+  <scope>provided</scope>
 </dependency>
 ```
 ```groovy
-implementation "net.dzikoysk.funnyguilds:plugin:4.10.0"
+compileOnly "net.dzikoysk.funnyguilds:plugin:4.10.0"
 ```
 ---
 #### FunnyGuilds
