@@ -1,11 +1,25 @@
 Lista najczęsciej zadawanych pytań w związku z pluginem FunnyGuilds.
 
 Spis treści:
+* Mgła przy wchodzeniu na teren gildii/opuszczaniu terenu gildii
 * Co to jest wersja nightly i gdzie ją mogę pobrać?
 * Gdzie znajdę listę uprawnień do FunnyGuilds?
 * Nie działają mi tagi, scoreboardy i punkty pod nickiem
 * Hologramy z najlepszymi gildiami
 * Integracja z CombatLogX
+
+<hr>
+
+**Q: Mgła przy wchodzeniu na teren gildii/opuszczaniu terenu gildii**<br>
+**A:** W pliku `config.yml` zmień
+```
+notification-boss-bar-flags:
+- CREATE_FOG
+```
+na
+```
+notification-boss-bar-flags: []
+```
 
 <hr>
 
