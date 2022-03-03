@@ -13,6 +13,8 @@ FunnyGuilds daje możliwość użycia placeholder'ów w innych pluginach, które
 > `%funnyguilds_logouts%`  
 > `%funnyguilds_kdr%`  
 > `%funnyguilds_position%`  
+### Relacyjne zmienne gracza
+> `%rel_funnyguilds_prefix%`
 ### Zmienne gildii
 > `%funnyguilds_g-allies%`  
 > `%funnyguilds_g-deaths%`  
