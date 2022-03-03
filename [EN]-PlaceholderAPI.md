@@ -13,6 +13,7 @@ You can use of placeholders from FunnyGuilds in other plugins that support the [
 > `%funnyguilds_logouts%`  
 > `%funnyguilds_kdr%`  
 > `%funnyguilds_position%`  
+> `%funnyguilds_position-typ%`
 ### Relational Player
 > `%rel_funnyguilds_prefix%`
 ### Guild
@@ -29,12 +30,15 @@ You can use of placeholders from FunnyGuilds in other plugins that support the [
 > `%funnyguilds_g-owner%`  
 > `%funnyguilds_g-points-format%`  
 > `%funnyguilds_g-points%`  
-> `%funnyguilds_g-position%`  
+> `%funnyguilds_g-position%`
+> `%funnyguilds_g-position-typ%`  
 > `%funnyguilds_g-region-size%`  
 > `%funnyguilds_g-tag%`  
 > `%funnyguilds_g-validity%`  
 ### Global
 > `%funnyguilds_gtop-x%`  
 > `%funnyguilds_ptop-x%`  
+> `%funnyguilds_gtop-typ-x%`  
+> `%funnyguilds_ptop-typ-x%`  
 > `%funnyguilds_guilds%`  
 > `%funnyguilds_users%`  
