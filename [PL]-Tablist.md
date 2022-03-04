@@ -57,30 +57,28 @@ Aby dodać kilka linijek do nagłówka lub stopki należy użyć znaku `|`, nast
 >   linijka 2
 > ```
 ***
-
 ### Stronicowanie
-Od wersji 4.10.0 dostępne jest stronicowanie tablisty. Konfiguracja wygląda bardzo podobnie jak w przypadku zwykłej tablisty. Każda strona jedynie nadpisuje główną, w przypadku braku wartości na stronie zostanie wyświetlona wartość ze zwykłej sekcji *player-list/header/footer*. Ilość cykli (cycles) to wartość określająca jak długo dana strona będzie widoczna (1 cykl = 1 odświeżenie tablisty, częstotliwość wysyłania tablisty można zmienić ustawiając wartość player-list-update-interval w **tablist.yml**). Można dodać nieskończenie wiele stron (ale lepiej zachować umiar 😉).
-```yml
-pages:
-- cycles: 10
-  player-list:
-    42: ' &b&lTOP &8- &b&lPunkty'
-    46: ' &b1. &7{PTOP-POINTS-1}'
-    47: ' &b2. &7{PTOP-POINTS-2}'
-    48: ' &b3. &7{PTOP-POINTS-3}'
-    77: ' &7Pozycja gildii: &b{G-POSITION-AVG_POINTS}'
-- cycles: 10
-  player-list:
-    42: ' &b&lTOP &8- &b&lZabojstwa'
-    46: ' &b1. &7{PTOP-KILLS-1}'
-    47: ' &b2. &7{PTOP-KILLS-2}'
-    48: ' &b3. &7{PTOP-KILLS-3}'
-    77: ' &7Pozycja gildii: &b{G-POSITION-KILLS}'
-  player-list-header: '&7GitHub: &agithub.com/funnyguilds'
-  player-list-footer: '&a&lWiadomosci braku (pokazujace sie, gdy gracz nie ma gildii)
-    mozna zmienic w pliku messages.yml!'
-```
-
+Od wersji 4.10.0 dostępne jest stronicowanie tablisty. Konfiguracja wygląda bardzo podobnie jak w przypadku zwykłej tablisty. Każda strona jedynie nadpisuje główną, w przypadku braku wartości na stronie zostanie wyświetlona wartość ze zwykłej sekcji *player-list/header/footer*. Ilość cykli (cycles) to wartość określająca jak długo dana strona będzie widoczna (1 cykl = 1 odświeżenie tablisty, częstotliwość  odświeżania tablisty można zmienić ustawiając wartość player-list-update-interval w **tablist.yml**). Można dodać nieskończenie wiele stron (ale lepiej zachować umiar 😉).
+> ```yml
+> pages:
+> - cycles: 10
+>   player-list:
+>     42: ' &b&lTOP &8- &b&lPunkty'
+>     46: ' &b1. &7{PTOP-POINTS-1}'
+>     47: ' &b2. &7{PTOP-POINTS-2}'
+>     48: ' &b3. &7{PTOP-POINTS-3}'
+> - cycles: 10
+>   player-list:
+>     42: ' &b&lTOP &8- &b&lZabojstwa'
+>     46: ' &b1. &7{PTOP-KILLS-1}'
+>     47: ' &b2. &7{PTOP-KILLS-2}'
+>     48: ' &b3. &7{PTOP-KILLS-3}'
+>   player-list-header: '&7GitHub: &agithub.com/funnyguilds'
+>   player-list-footer: '&a&lWiadomosci braku (pokazujace sie, gdy gracz nie ma gildii)
+>    mozna zmienic w pliku messages.yml!'
+> ```
+> Notka: ustawienie znajduje się w pliku **tablist.yml**
+***
 ### Informacja o "braku"
 Wszystkie informacje o Braku gildii, topki, sojuszników, zastępców itd. możesz zmienić tutaj.
 > ```yml
