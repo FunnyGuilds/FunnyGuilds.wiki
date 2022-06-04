@@ -19,5 +19,5 @@
 * [PL - API for Developers](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-API-for-Developers)
 * [PL - Tablist](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist)
 * [PL - Komendy](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Komendy)
-* [PL - Permisje](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Permisje)
+* [PL - Uprawnienia](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Uprawnienia)
 * [PL - PlaceholderAPI](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-PlaceholderAPI)
