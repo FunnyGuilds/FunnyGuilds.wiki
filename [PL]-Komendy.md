@@ -177,4 +177,7 @@
 > 
 > `/rankreset` `/resetrank`  
 > Resetuje rank.
+>
+>`/statsreset`
+> Resetuje statystyki.
 ***
