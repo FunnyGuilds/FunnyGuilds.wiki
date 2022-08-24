@@ -45,6 +45,7 @@ funnyguilds.playerinfo
 funnyguilds.pvp
 funnyguilds.ranking
 funnyguilds.rankreset
+funnyguilds.statsreset
 funnyguilds.setbase
 funnyguilds.tnt
 funnyguilds.top
