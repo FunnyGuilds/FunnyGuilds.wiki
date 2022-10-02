@@ -21,3 +21,4 @@
 * [PL - Komendy](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Komendy)
 * [PL - Uprawnienia](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Uprawnienia)
 * [PL - PlaceholderAPI](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-PlaceholderAPI)
+* [PL - Formaty czatu](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Formaty-czatu)
