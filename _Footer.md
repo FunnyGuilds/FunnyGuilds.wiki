@@ -1,1 +1,1 @@
-<p align="center"><b>🏹 FunnyGuilds Team 2014-2022999</b></p>
+<p align="center"><b>KCode BETTER Discord</b></p>
