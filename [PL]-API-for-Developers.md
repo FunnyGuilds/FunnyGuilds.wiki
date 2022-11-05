@@ -73,7 +73,11 @@ if (guildOption.isPresent()) {
 }
 ```
 ```java
-Guild guild = user.getGuild(); //guild is nullable
+Option<Guild> guildOption = user.getGuild();
+
+if (guildOption.isPresent()) {
+    Guild guild = guildOption.get();
+}
 ```
 ---
 ### Nasłuchiwanie wydarzeń
@@ -90,7 +94,7 @@ Przykład z `GuildDeleteEvent`
 public class GuildDeleteListener implements Listener {
 
     @EventHandler
-    public void onGuildCreate(GuildDeleteEvent event) {
+    public void onGuildDelete(GuildDeleteEvent event) {
         Guild guild = event.getGuild();
         User doer = event.getDoer();
         FunnyEvent.EventCause eventCause = event.getEventCause();
