@@ -1,4 +1,4 @@
-> Info: FunnyGuilds API Nightly 4.10.0
+> Info: FunnyGuilds API Nightly 4.10.2
 
 ## FunnyGuilds API
 #### Repository (Maven or Gradle)
@@ -16,12 +16,12 @@ maven { url "https://repo.panda-lang.org/releases" }
 <dependency>
   <groupId>net.dzikoysk.funnyguilds</groupId>
   <artifactId>plugin</artifactId>
-  <version>4.10.0</version>
+  <version>4.10.2</version>
   <scope>provided</scope>
 </dependency>
 ```
 ```groovy
-compileOnly "net.dzikoysk.funnyguilds:plugin:4.10.0"
+compileOnly "net.dzikoysk.funnyguilds:plugin:4.10.2"
 ```
 ---
 #### FunnyGuilds
