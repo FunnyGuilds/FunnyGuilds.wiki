@@ -8,6 +8,6 @@
 
 **`{TAG}`** - Znacznik ten pokazuje TAG gildii, w przypadku braku jest pusty
 
-**`{RANK}`** - Znacznik ten pokazuje, który gracz znajduje się w rankingu punktów.
+**`{RANK}`** - Znacznik ten pokazuje, który gracz znajduje się w rankingu punktów
 
-**`{POINTS}`** lub **`{POINTS-FORMAT}`** - Znacznik ten pokazuje ilość punktów gracza.
+**`{POINTS}`** lub **`{POINTS-FORMAT}`** - Znacznik ten pokazuje ilość punktów gracza
