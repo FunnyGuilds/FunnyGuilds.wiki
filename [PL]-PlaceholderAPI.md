@@ -13,7 +13,6 @@ FunnyGuilds daje możliwość użycia placeholder'ów w innych pluginach, które
 > `%funnyguilds_logouts%`  
 > `%funnyguilds_kdr%`  
 > `%funnyguilds_position%`  
-> `%funnyguilds_position-typ%`
 > `%funnyguilds_position-typ%`   
 > `%funnyguilds_guild-position%`
 ### Relacyjne zmienne gracza
