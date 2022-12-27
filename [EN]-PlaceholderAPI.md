@@ -14,6 +14,7 @@ You can use of placeholders from FunnyGuilds in other plugins that support the [
 > `%funnyguilds_kdr%`  
 > `%funnyguilds_position%`  
 > `%funnyguilds_position-typ%`
+> `%funnyguilds_guild-position%`
 ### Relational Player
 > `%rel_funnyguilds_prefix%`
 ### Guild
