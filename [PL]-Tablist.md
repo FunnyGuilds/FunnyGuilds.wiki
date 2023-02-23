@@ -1,4 +1,4 @@
-#### UWAGA! Przedstawiona konfiguracja posiada składnię z nowego wydania FunnyGuilds v4.10.0+! Upewnij się, że masz aktualną wersję pluginu! 
+#### UWAGA! Przedstawiona konfiguracja posiada składnię z nowego wydania FunnyGuilds v4.11.0+! Upewnij się, że masz aktualną wersję pluginu! 
 ***
 ### Lista graczy na serwerze
 Lista graczy inaczej "TabList" służy do pokazywania informacji o gildii, graczu, serwerze, topce itd.
@@ -11,10 +11,10 @@ Tutaj zostały opisane dokładnie wszystkie ustawienia dotyczące Tablisty.
 ***
 
 ### Podstawowe ustawienia
-W sekcji `player-list:` możemy ustawić wygląd wierszy tablisty.  
+W sekcji `cells:` możemy ustawić wygląd wierszy tablisty.  
 Można je numerować **od 1 do 80** maksymalnie. W [Schemacie numeracji Tablisty](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) pokazano w jaki sposób są numerowane wiersze tablisty.
 > ```yml
-> player-list:
+> cells:
 >   1: '&7Nick: &b{PLAYER}'
 >   2: '&7Ping: &b{PING}'
 >   3: '&7Punkty: &b{POINTS}'
@@ -40,41 +40,41 @@ Można je numerować **od 1 do 80** maksymalnie. W [Schemacie numeracji Tablisty
 > Notka: ustawienie znajduje się w pliku **tablist.yml**
 ***
 ### Nagłówek i stopka
-Nagłówek i stopka tablisty zostały zaprezentowane w [Schemacie numeracji Tablisty](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) (nagłówek `player-list-header`) (stopka `player-list-footer`), możesz zmienić ich wygląd w pliku `tablist.yml`.
+Nagłówek i stopka tablisty zostały zaprezentowane w [Schemacie numeracji Tablisty](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#schemat-numeracji-tablisty) (nagłówek `header`) (stopka `footer`), możesz zmienić ich wygląd w pliku `tablist.yml`.
 > ```yml
 > # Wyglad naglowka w liscie graczy.
-> player-list-header: '&7FunnyGuilds &b4.9.3 Tribute'
+> header: '&7FunnyGuilds &b4.9.3 Tribute'
 > # Wyglad stopki w liscie graczy.
-> player-list-footer: '&c&lWiadomosci braku (pokazujace sie, gdy gracz nie ma gildii) mozna zmienic w pliku messages.yml!'
+> footer: '&c&lWiadomosci braku (pokazujace sie, gdy gracz nie ma gildii) mozna zmienic w pliku messages.yml!'
 > ```
 > Notka: ustawienie znajduje się w pliku **tablist.yml**
 
 Aby dodać kilka linijek do nagłówka lub stopki należy użyć znaku `|`, następnie wprowadzić kolejne linijki poprzedzając je dwiema spacjami
 > ```yml
 > # Wyglad stopki w liscie graczy.
-> player-list-footer: |
+> footer: |
 >   linijka 1
 >   linijka 2
 > ```
 ***
 ### Stronicowanie
-Od wersji 4.10.0 dostępne jest stronicowanie tablisty. Konfiguracja wygląda bardzo podobnie jak w przypadku zwykłej tablisty. Każda strona jedynie nadpisuje główną, w przypadku braku wartości na stronie zostanie wyświetlona wartość ze zwykłej sekcji *player-list/header/footer*. Ilość cykli (cycles) to wartość określająca jak długo dana strona będzie widoczna (1 cykl = 1 odświeżenie tablisty, częstotliwość  odświeżania tablisty można zmienić ustawiając wartość player-list-update-interval w **tablist.yml**). Można dodać nieskończenie wiele stron (ale lepiej zachować umiar 😉).
+Od wersji 4.10.0 dostępne jest stronicowanie tablisty. Konfiguracja wygląda bardzo podobnie jak w przypadku zwykłej tablisty. Każda strona jedynie nadpisuje główną, w przypadku braku wartości na stronie zostanie wyświetlona wartość ze zwykłej sekcji *cells/header/footer*. Ilość cykli (cycles) to wartość określająca jak długo dana strona będzie widoczna (1 cykl = 1 odświeżenie tablisty, częstotliwość  odświeżania tablisty można zmienić ustawiając wartość update-interval w **tablist.yml**). Można dodać nieskończenie wiele stron (ale lepiej zachować umiar 😉).
 > ```yml
 > pages:
 > - cycles: 10
->   player-list:
+>   cells:
 >     42: ' &b&lTOP &8- &b&lPunkty'
 >     46: ' &b1. &7{PTOP-POINTS-1}'
 >     47: ' &b2. &7{PTOP-POINTS-2}'
 >     48: ' &b3. &7{PTOP-POINTS-3}'
 > - cycles: 10
->   player-list:
+>   cells:
 >     42: ' &b&lTOP &8- &b&lZabojstwa'
 >     46: ' &b1. &7{PTOP-KILLS-1}'
 >     47: ' &b2. &7{PTOP-KILLS-2}'
 >     48: ' &b3. &7{PTOP-KILLS-3}'
->   player-list-header: '&7GitHub: &agithub.com/funnyguilds'
->   player-list-footer: '&a&lWiadomosci braku (pokazujace sie, gdy gracz nie ma gildii)
+>   header: '&7GitHub: &agithub.com/funnyguilds'
+>   footer: '&a&lWiadomosci braku (pokazujace sie, gdy gracz nie ma gildii)
 >    mozna zmienic w pliku messages.yml!'
 > ```
 > Notka: ustawienie znajduje się w pliku **tablist.yml**
@@ -107,38 +107,38 @@ Wszystkie informacje o Braku gildii, topki, sojuszników, zastępców itd. może
 
 > ```yml
 > # Liczba pingu pokazana przy każdej komorce.
-> player-list-ping: 0
+> cells-ping: 0
 > ```
 > Notka: ustawienie znajduje się w pliku **tablist.yml**
 ***
 
 ### Zapełnienie wierszy
-`player-list-fill-cells:` Jeśli ustawione na `true` wszystkie komórki graczy zostaną zapełnione, nie zważywszy na liczbę graczy online.
+`fill-cells:` Jeśli ustawione na `true` wszystkie komórki graczy zostaną zapełnione, nie zważywszy na liczbę graczy online.
 > ```yml
 > # Czy wszystkie możliwe komórki maja zostać zapełnione, nie zważywszy na liczbę graczy online
-> player-list-fill-cells: true
+> fill-cells: true
 > ```
 > Notka: ustawienie znajduje się w pliku **tablist.yml**
 ***
 
 ### Aktywność TabListy
-`player-list-enable:` Jeśli ustawione na `true` tablista będzie działała. Jeśli nie chcesz, aby tablista się wyświetlała ustaw na `false`.  
-`player-list-update-interval:` Czas w którym tablista ma aktualizować informacje.  
+`enabled` Jeśli ustawione na `true` tablista będzie działała. Jeśli nie chcesz, aby tablista się wyświetlała ustaw na `false`.  
+`update-interval:` Czas w którym tablista ma aktualizować informacje.  
 ##### UWAGA: Czas jest podawany w tickach! (20 tick to 1 sekunda)
 > ```yml
 > # Czy tablista ma byc wlaczona
-> player-list-enable: true
+> enabled: true
 > # Co ile tickow lista graczy powinna zostac odswiezona
-> player-list-update-interval: 20
+> update-interval: 20
 > ```
 > Notka: ustawienie znajduje się w pliku **tablist.yml**
 ***
 
 ### Kolor zmiennych
-`player-list-use-relationship-colors:` Jeśli ustawione na `true` kolory znaczników `{PTOP-%}` oraz `{GTOP-%}` będą pokolorowane w zależności od relacji gildyjnych [neutralność, sojusz, wojna]. Jeśli nie chcesz, aby kolory tych znaczników były zależne od relacji to ustaw na `false`.
+`use-relationship-colors:` Jeśli ustawione na `true` kolory znaczników `{PTOP-%}` oraz `{GTOP-%}` będą pokolorowane w zależności od relacji gildyjnych [neutralność, sojusz, wojna]. Jeśli nie chcesz, aby kolory tych znaczników były zależne od relacji to ustaw na `false`.
 > ```yml
 > # Czy zmienne typu {PTOP-%} oraz {GTOP-%} powinny byc pokolorowane w zaleznosci od relacji gildyjnych
-> player-list-use-relationship-colors: false
+> use-relationship-colors: false
 > ```
 > Notka: ustawienie znajduje się w pliku **tablist.yml**
 ***
@@ -157,16 +157,6 @@ Po zainstalowaniu wtyczki PlaceholderAPI możesz pobrać nowe znaczniki.
 > Po wykonaniu tej komendy wszystkie znaczniki takie jak ilość HP `%player_health%` będą już obsługiwane w TabList FunnyGuilds.  
 
 Pełna lista możliwych znaczników i komend do nich [PAPI-placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#papi-placeholders-1).
-
-***
-
-### MVdWPlaceholderAPI 
-FunnyGuilds wspiera dodatkowe znaczniki od [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/). 
-Po zainstalowaniu wtyczki możesz używać znaczników od MVdWPlaceholderAPI w tablist.
-***
-
-### BungeeTabListPlus
-FunnyGuilds wspiera takze placeholdery w BungeeTabListPlus. Więcej informacji na ten temat pojawi się [[PL] - BungeeTabListPlus](https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-Tablist#BungeeTabListPlus).
 ***
 
 ### Schemat numeracji TabListy.  
