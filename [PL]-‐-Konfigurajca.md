@@ -22,3 +22,15 @@ Predefiniowane wartości:
 
 **Dodatkowo:** Można dla tego typu zdefiniować własne wartości. Przydatne do tego może okazać się [ta strona](https://regex101.com/) 
 
+Material
+
+---
+
+
+
+ItemStack
+
+---
+
+TODO
+
