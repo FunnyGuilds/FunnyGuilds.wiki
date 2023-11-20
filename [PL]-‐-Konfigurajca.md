@@ -63,6 +63,6 @@ money: <wartość> (wymagany plugin Vault)
 # ranking: <wartość> # 2*
 ```
 
-1* - priorytet trzeba podać jedynie w przypadku wymagań zależnych od posiadanych uprawnień
+1* - priorytet trzeba podać jedynie w przypadku wymagań zależnych od posiadanych uprawnień <br>
 2* - wartość rankingu trzeba podać jedynie przy np. zakładaniu gildii lub dołączaniu do niej
 
