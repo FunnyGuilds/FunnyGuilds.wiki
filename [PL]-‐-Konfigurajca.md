@@ -34,3 +34,18 @@ TODO
 
 TODO
 
+### Requirements
+
+---
+
+```yaml
+priority: <wartość> (od 0 do 127)
+items: (https://github.com/FunnyGuilds/FunnyGuilds/wiki/%5BPL%5D-%E2%80%90-Konfigurajca#itemstack)
+- <przedmiot 1>
+- <przedmiot 2>
+- ...
+exp: <wartość>
+money: <wartość> (wymagany plugin Vault)
+ranking: <wartość>
+```
+
