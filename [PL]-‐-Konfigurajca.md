@@ -22,6 +22,20 @@ Predefiniowane wartości:
 
 **Dodatkowo:** Można dla tego typu zdefiniować własne wartości. Przydatne do tego może okazać się [ta strona](https://regex101.com/) 
 
+### Duration
+
+---
+
+Format: `<wartość><jednostka><wartość><jednostka><...>`
+
+Jednostki:
+- s - sekundy
+- m - minuty
+- h - godziny
+- d - dni
+
+Przykład: `1m30s` - 1.5 minuty
+
 ### Material
 
 ---
