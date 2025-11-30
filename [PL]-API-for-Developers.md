@@ -1,28 +1,56 @@
 > Info: FunnyGuilds API Nightly 4.10.2
 
 ## FunnyGuilds API
-#### Repository (Maven or Gradle)
+
+#### Maven
 ```xml
 <repository>
-  <id>panda-repository</id>
-  <url>https://repo.panda-lang.org/releases</url>
+    <id>reposilite-snapshots-repository</id>
+    <url>https://maven.reposilite.com/snapshots</url>
 </repository>
 ```
-```groovy
-maven { url "https://repo.panda-lang.org/releases" }
-```
-#### Dependencies (Maven or Gradle)
 ```xml
 <dependency>
-  <groupId>net.dzikoysk.funnyguilds</groupId>
-  <artifactId>plugin</artifactId>
-  <version>4.10.2</version>
-  <scope>provided</scope>
+    <groupId>net.dzikoysk.funnyguilds</groupId>
+    <artifactId>plugin</artifactId>
+    <version>4.13.1-SNAPSHOT</version>
+    <classifier>all</classifier>
+    <scope>provided</scope>
 </dependency>
 ```
+
+#### Gradle Groovy
 ```groovy
-compileOnly "net.dzikoysk.funnyguilds:plugin:4.10.2"
+repositories {
+    mavenCentral()
+    maven {
+        name 'reposilite-snapshots-repository'
+        url 'https://maven.reposilite.com/snapshots'
+    }
+}
 ```
+```groovy
+dependencies {
+    implementation 'net.dzikoysk.funnyguilds:plugin:4.13.1-SNAPSHOT:all'
+}
+```
+
+#### Gradle Kotlin
+```kotlin
+repositories {
+    mavenCentral()
+    maven {
+        name = "reposilite-snapshots-repository"
+        url = uri("https://maven.reposilite.com/snapshots")
+    }
+}
+```
+```kotlin
+dependencies {
+    implementation("net.dzikoysk.funnyguilds:plugin:4.13.1-SNAPSHOT:all")
+}
+```
+
 ---
 #### FunnyGuilds
 Główna instancja pluginu. Powinna zostać pobrana tylko raz np.:
