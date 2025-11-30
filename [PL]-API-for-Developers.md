@@ -1,4 +1,4 @@
-> Info: FunnyGuilds API Nightly 4.10.2
+> Info: FunnyGuilds API Nightly 4.13.0
 
 ## FunnyGuilds API
 
