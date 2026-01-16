@@ -12,11 +12,12 @@ You can use of placeholders from FunnyGuilds in other plugins that support the [
 > `%funnyguilds_assists%`  
 > `%funnyguilds_logouts%`  
 > `%funnyguilds_kdr%`  
-> `%funnyguilds_position%`  
 > `%funnyguilds_position-typ%`   
 > `%funnyguilds_guild-position%`
+
 ### Relational Player
 > `%rel_funnyguilds_prefix%`
+
 ### Guild
 > `%funnyguilds_g-allies%`  
 > `%funnyguilds_g-deaths%`  
@@ -36,9 +37,8 @@ You can use of placeholders from FunnyGuilds in other plugins that support the [
 > `%funnyguilds_g-region-size%`  
 > `%funnyguilds_g-tag%`  
 > `%funnyguilds_g-validity%`  
-### Global
-> `%funnyguilds_gtop-x%`  
-> `%funnyguilds_ptop-x%`  
+
+### Global 
 > `%funnyguilds_gtop-typ-x%`  
 > `%funnyguilds_ptop-typ-x%`  
 > `%funnyguilds_guilds%`  
